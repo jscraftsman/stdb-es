@@ -34,7 +34,7 @@ framework-neutral API against 2.17.0 without changing core package behavior.
 
 - [x] Phase 1 — Version floor and toolchain alignment: raise peer/dev/CI versions, update active docs,
       and add this record.
-- [ ] Phase 2 — Regenerate bindings and revalidate examples: regenerate committed bindings with CLI
+- [x] Phase 2 — Regenerate bindings and revalidate examples: regenerate committed bindings with CLI
       2.17.0 and rerun example typechecks/tests/builds/integration checks.
 - [ ] Phase 3 — Live smoke and closeout: run live smoke on a disposable 2.17.0 server, confirm normal
       republish, and close this record as `completed`.
@@ -47,7 +47,21 @@ framework-neutral API against 2.17.0 without changing core package behavior.
 - Active docs now state the 2.17.0 floor / 2.17.x tested line where they describe current support.
 - No package source or public API signatures changed.
 
+## Phase 2 verification
+
+- SpacetimeDB CLI `2.17.0` (commit `303c7ddcd7058563ec2dbd3524941aa3c5101dbe`) was installed and used.
+- Regenerated committed bindings for `react-counter`, `phaser-counter`, and `permissions`; diffs were
+  limited to generated CLI version/comment metadata (no hand edits).
+- `npm run example:react-counter:typecheck`, `npm run example:phaser-counter:typecheck`, and
+  `npm run example:permissions:typecheck` passed.
+- `npm run example:react-counter:test`, `npm run example:phaser-counter:test`, and
+  `npm run example:permissions:test` passed.
+- `npm run example:react-counter:build`, `npm run example:phaser-counter:build`,
+  `npm run example:permissions:build`, and `npm --prefix examples/permissions/web run build` passed.
+- Live integration suites passed on disposable local servers: React 5/5, Phaser 5/5, Permissions 4
+  passed + 1 skipped (opt-in real-Google-token test).
+
 ## Current state
 
-Phase 1 is ready for review. Phase 2 (binding regeneration and example validation) is next. No public
-API signatures have changed.
+Phase 2 is ready for review. Phase 3 (live smoke and closeout) is next. No public API signatures have
+changed.
