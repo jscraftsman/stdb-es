@@ -21,8 +21,9 @@ Target: a TypeScript npm package for SpacetimeDB 2.17.x (CLI verified locally: `
 > aligns the peer floor, subscription error contract, and tiered-storage guidance with 2.16.x.
 > All phases are complete and the change record is readonly historical data.
 
-> **Active scope change:** [SpacetimeDB 2.17 support](spec-changes/spacetimedb-2-17-support.md)
+> **Completed scope change:** [SpacetimeDB 2.17 support](spec-changes/spacetimedb-2-17-support.md)
 > raises the peer/CLI/tested floor to 2.17.x and verifies the existing API against 2.17.0.
+> All phases are complete and the change record is readonly historical data.
 
 > **Completed scope change:** [Permissions example (M16)](spec-changes/permissions-example-m16.md)
 > adds a full-stack counter example for Google OIDC authentication and public/private authorization.
