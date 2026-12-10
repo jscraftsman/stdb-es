@@ -38,7 +38,7 @@ one generated client, and one small reference UI screen.
 
 ```bash
 node --version          # 20 or newer
-spacetime --version     # 2.16.x
+spacetime --version     # 2.17.x
 ```
 
 Start a local SpacetimeDB server separately, and make sure the `local` nickname exists:
@@ -97,7 +97,7 @@ want a scratch reset.
     "stdb-es": "latest"
   },
   "devDependencies": {
-    "spacetimedb": "2.16.3",
+    "spacetimedb": "2.17.0",
     "typescript": "^5.7.0"
   }
 }
@@ -119,7 +119,7 @@ want a scratch reset.
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "spacetimedb": "2.16.3",
+    "spacetimedb": "2.17.0",
     "stdb-es": "latest"
   },
   "devDependencies": {
