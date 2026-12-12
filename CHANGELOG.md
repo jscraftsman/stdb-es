@@ -1,3 +1,18 @@
+## 0.4.5 (2026-12-12)
+
+### Fix
+
+- **CI/CD**: Fixed CI error in examples
+
+### Refactor
+
+- **SpacetimeUpgrade**: STDB v2.18.0, Phase 3 - Live smoke and closeout
+- **SpacetimeUpgrade**: STDB v2.18.0, Phase 2 - Regenerate bindings and revalidate examples
+- **SpacetimeUpgrade**: STDB v2.18.0, Phase 1 - Version floor and toolchain alignment: raise peer/dev/CI versions and update active docs
+- **SpacetimeUpgrade**: STDB v2.17.0, Phase 3, final changes
+- **SpacetimeUpgrade**: STDB v2.17.0, Phase 2 - Version floor and toolchain alignment: raise peer/dev/CI versions and update active docs
+- **SpacetimeUpgrade**: STDB v2.17.0, Phase 1 - Version floor and toolchain alignment: raise peer/dev/CI versions and update active docs
+
 ## 0.4.4 (2026-11-27)
 
 ### Fix
