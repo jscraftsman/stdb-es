@@ -1,9 +1,8 @@
 # SpacetimeDB 2.18 support
 
-**Status: on-going**
+**Status: completed**
 
-> Active spec-change record. It may be updated while the work is in progress. When all phases are
-> complete, change the status to `completed` and treat it as readonly historical data.
+> Completed spec-change record. All phases are done; treat this as readonly historical data.
 
 ## Scope
 
@@ -37,7 +36,7 @@ framework-neutral API against 2.18.0 without changing core package behavior.
       and add this record.
 - [x] Phase 2 — Regenerate bindings and revalidate examples: regenerate committed bindings with CLI
       2.18.0 and rerun example typechecks/tests/builds/integration checks.
-- [ ] Phase 3 — Live smoke and closeout: run live smoke on a disposable 2.18.0 server, confirm normal
+- [x] Phase 3 — Live smoke and closeout: run live smoke on a disposable 2.18.0 server, confirm normal
       republish, and close this record as `completed`.
 
 ## Phase 1 verification
@@ -62,7 +61,14 @@ framework-neutral API against 2.18.0 without changing core package behavior.
 - Live integration suites passed on disposable local servers: React 5/5, Phaser 5/5, Permissions 4
   passed + 1 skipped (opt-in real-Google-token test).
 
+## Phase 3 verification
+
+- `npm run smoke` passed on a disposable in-memory SpacetimeDB 2.18.0 server (19/19 publish-smoke checks).
+- `npm run smoke:integration` passed (19/19 integration-kit checks).
+- Normal republish (`npm run example:react-counter:publish`, no `--delete-data`) succeeded against the same 2.18.0 server.
+- `CHANGELOG.md` was not modified and nothing was published.
+
 ## Current state
 
-Phase 2 is ready for review. Phase 3 (live smoke and closeout) is next. No public API signatures have
-changed.
+All three phases are complete. The SpacetimeDB 2.18 support change is closed; this record is readonly
+historical data. No public API signatures changed.
