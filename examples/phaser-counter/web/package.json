@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "phaser": "^4.2.1",
-    "spacetimedb": "2.16.3",
+    "spacetimedb": "2.18.0",
     "stdb-es": "file:../../.."
   },
   "devDependencies": {
