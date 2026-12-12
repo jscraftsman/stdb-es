@@ -38,7 +38,7 @@ one generated client, and one small reference UI screen.
 
 ```bash
 node --version          # 20 or newer
-spacetime --version     # 2.16.x
+spacetime --version     # 2.18.x
 ```
 
 Start a local SpacetimeDB server separately, and make sure the `local` nickname exists:
@@ -97,7 +97,7 @@ want a scratch reset.
     "stdb-es": "latest"
   },
   "devDependencies": {
-    "spacetimedb": "2.16.3",
+    "spacetimedb": "2.18.0",
     "typescript": "^5.7.0"
   }
 }
@@ -119,7 +119,7 @@ want a scratch reset.
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "spacetimedb": "2.16.3",
+    "spacetimedb": "2.18.0",
     "stdb-es": "latest"
   },
   "devDependencies": {
@@ -135,8 +135,8 @@ want a scratch reset.
 `latest` keeps this walkthrough focused on the published npm package. Equivalently, run
 `npm install stdb-es@latest` inside `spacetimedb/` and again inside `web/`; the root `npm install`
 below performs both through npm workspaces. Pin the exact version npm resolves in an application you
-intend to reproduce. `stdb-es` declares `spacetimedb >=2.16.3 <3` as a peer; both subprojects install
-`2.16.3` explicitly because generated bindings are version-specific.
+intend to reproduce. `stdb-es` declares `spacetimedb >=2.18.0 <3` as a peer; both subprojects install
+`2.18.0` explicitly because generated bindings are version-specific.
 
 Add the config files:
 

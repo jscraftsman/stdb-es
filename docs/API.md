@@ -4,7 +4,7 @@ This is the complete reference for the **shipped** `stdb-es` consumer API. For t
 see the [Package Usage Guide](usage-guide.md). Planned APIs are listed at the end and are not
 available yet.
 
-> Requires `spacetimedb >= 2.16.3 < 3`. JSON event payloads are the only implemented payload mode.
+> Requires `spacetimedb >= 2.18.0 < 3`. JSON event payloads are the only implemented payload mode.
 > `stdb-es/server` is for TypeScript server modules only. `stdb-es/testing/integration` is Node/CLI-only.
 > `.` and `./client` are framework-neutral: they contain no React, Phaser, DOM, or Node-only APIs.
 > `vitest >= 3 < 4` is a required peer dependency; `stdb-es/testing` is built on Vitest.
@@ -477,7 +477,7 @@ resubmitting identical ids is a valid replay even when `expectedVersion` is stal
 
 ## 5. `stdb-es/testing/integration` — live integration tooling (Node-only)
 
-This entry owns a real server lifecycle and needs the SpacetimeDB CLI `2.16.3` on `PATH`. It has no
+This entry owns a real server lifecycle and needs the SpacetimeDB CLI `2.18.0` on `PATH`. It has no
 `vitest` dependency. In owned local mode the spawned server uses a unique temporary `--data-dir`, so
 it does not contend with another server's `spacetime.pid` lock. See the
 [integration testing guide](integration%20testing.md) for task-oriented examples.

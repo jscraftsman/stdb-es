@@ -108,7 +108,7 @@ try {
     private: true,
     version: '0.0.0',
     type: 'module',
-    dependencies: { 'stdb-es': dependency, spacetimedb: '2.16.3' },
+    dependencies: { 'stdb-es': dependency, spacetimedb: '2.18.0' },
   });
   writeJson('module/tsconfig.json', sharedTsconfig);
   write(
@@ -132,7 +132,7 @@ try {
     private: true,
     version: '0.0.0',
     type: 'module',
-    dependencies: { 'stdb-es': dependency, spacetimedb: '2.16.3' },
+    dependencies: { 'stdb-es': dependency, spacetimedb: '2.18.0' },
   });
   writeJson('web/tsconfig.json', sharedTsconfig);
   write(
@@ -157,7 +157,7 @@ try {
     private: true,
     version: '0.0.0',
     type: 'module',
-    dependencies: { 'stdb-es': dependency, spacetimedb: '2.16.3' },
+    dependencies: { 'stdb-es': dependency, spacetimedb: '2.18.0' },
   });
   writeJson('node/tsconfig.json', sharedTsconfig);
   write(
