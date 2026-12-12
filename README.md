@@ -8,8 +8,8 @@ SpacetimeDB is the whole backend. The module is the application server, reducers
 and views are the client read path. `stdb-es` adds the event-sourcing half without asking you to run
 a second database, a message broker, or a separate read-model store.
 
-> **Status: 0.4.4, pre-release.** The API may change. Requires `spacetimedb >= 2.17.0 < 3`.
-> SpacetimeDB 2.17.0 is the verified/tested floor (see docs/spec-changes/spacetimedb-2-17-support.md);
+> **Status: 0.4.4, pre-release.** The API may change. Requires `spacetimedb >= 2.18.0 < 3`.
+> SpacetimeDB 2.18.0 is the verified/tested floor (see docs/spec-changes/spacetimedb-2-18-support.md);
 > React and Phaser are reference UIs, not package APIs. JSON event payloads are the only
 > implemented mode; typed-enum payloads are designed but not shipped yet. TypeScript server modules only.
 

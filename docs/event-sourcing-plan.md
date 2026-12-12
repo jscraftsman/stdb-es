@@ -3,7 +3,7 @@
 Reference: [BuildYourOwnEventStore](https://github.com/oskardudycz/EventSourcing.NetCore/tree/main/Workshops/BuildYourOwnEventStore)
 (Postgres + Dapper + a PL/pgSQL `append_event` function).
 
-Target: a TypeScript npm package for SpacetimeDB 2.17.x (CLI verified locally: `spacetimedb-cli 2.17.0`; 2.16.x remained supported before the floor bump).
+Target: a TypeScript npm package for SpacetimeDB 2.18.x (CLI verified locally: `spacetimedb-cli 2.18.0`; 2.16.x/2.17.x remained supported before floor bumps).
 
 > Implementation note: this plan was written under the working name `spacetime-event-store`; the
 > package shipped as **`stdb-es`**, with entry points `.`, `./server`, `./client`, `./testing`, and
@@ -24,6 +24,9 @@ Target: a TypeScript npm package for SpacetimeDB 2.17.x (CLI verified locally: `
 > **Completed scope change:** [SpacetimeDB 2.17 support](spec-changes/spacetimedb-2-17-support.md)
 > raises the peer/CLI/tested floor to 2.17.x and verifies the existing API against 2.17.0.
 > All phases are complete and the change record is readonly historical data.
+
+> **Active scope change:** [SpacetimeDB 2.18 support](spec-changes/spacetimedb-2-18-support.md)
+> raises the peer/CLI/tested floor to 2.18.x and verifies the existing API against 2.18.0.
 
 > **Completed scope change:** [Permissions example (M16)](spec-changes/permissions-example-m16.md)
 > adds a full-stack counter example for Google OIDC authentication and public/private authorization.
@@ -250,7 +253,7 @@ stdb-es/
     "./testing": "./dist/testing/index.js",
     "./testing/integration": "./dist/testing/integration/index.js"
   },
-  "peerDependencies": { "spacetimedb": ">=2.16.3 <3", "vitest": ">=3 <4" },
+  "peerDependencies": { "spacetimedb": ">=2.18.0 <3", "vitest": ">=3 <4" },
   "peerDependenciesMeta": { "vitest": { "optional": true } }
 }
 ```
@@ -979,7 +982,7 @@ recovery, and queries the anonymous view. It runs against `spacetime start --in-
 ### 14.5 CI (R5)
 
 `.github/workflows/ci.yml` runs on push, pull request, and manual dispatch. It pins Node `24.22.3`
-and SpacetimeDB CLI `2.16.3`, then gates on build, library and example typechecks, offline
+and SpacetimeDB CLI `2.18.0`, then gates on build, library and example typechecks, offline
 `vitest run`, a packed fresh-workspace install (`npm run check:pack`), the live maintainer smoke, and
 the consumer integration smoke (`npm run smoke:integration`) on disposable in-memory local servers.
 The pack check verifies the published `exports` map and shipped declarations from module-like and
